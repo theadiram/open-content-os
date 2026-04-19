@@ -1,0 +1,32 @@
+{
+  "stage": "ideation",
+  "description": "Evaluate whether research and idea generation produce a usable concept scaffold.",
+  "rubric_threshold": 68,
+  "allow_warn_below_threshold": true,
+  "dimensions": [
+    {
+      "name": "clarity",
+      "label": "Clarity",
+      "weight": 25,
+      "keywords": ["short concept summary", "why it matters", "tension", "proof promise"]
+    },
+    {
+      "name": "research_depth",
+      "label": "Research Depth",
+      "weight": 25,
+      "keywords": ["research", "references", "outlier", "risk"]
+    },
+    {
+      "name": "brand_fit",
+      "label": "Brand Fit",
+      "weight": 25,
+      "keywords": ["creator", "why it fits the creator", "audience", "brand"]
+    },
+    {
+      "name": "proof_strength",
+      "label": "Proof Strength",
+      "weight": 25,
+      "keywords": ["proof", "references", "risk", "hold vs remix"]
+    }
+  ]
+}

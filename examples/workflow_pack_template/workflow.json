@@ -1,0 +1,107 @@
+{
+  "name": "your_workflow",
+  "description": "A starter workflow pack. Rename stages, sections, skills, and roles for your content system.",
+  "entry_stage": "ideation",
+  "skill_pack": "your_skill_pack",
+  "stages": [
+    {
+      "name": "ideation",
+      "label": "Research + Ideation",
+      "agent_role": "research_ideation_agent",
+      "description": "Turn a raw idea into candidate concepts.",
+      "reads_sections": ["Raw Idea"],
+      "writes_sections": ["Research", "Idea Generation"],
+      "required_skills": ["brand_context", "research", "idea_generation"],
+      "allowed_capabilities": [
+        "youtube.search_videos",
+        "youtube.get_video",
+        "youtube.get_videos",
+        "youtube.get_comments",
+        "transcript.get_video_transcript",
+        "web_search.search",
+        "web_fetch.fetch_url"
+      ],
+      "next_stage": "validation"
+    },
+    {
+      "name": "validation",
+      "label": "Validation",
+      "agent_role": "validation_agent",
+      "description": "Decide whether the concept is worth making.",
+      "reads_sections": ["Idea Generation"],
+      "writes_sections": ["Validation"],
+      "required_skills": ["brand_context", "idea_validation"],
+      "next_stage": "packaging"
+    },
+    {
+      "name": "packaging",
+      "label": "Packaging",
+      "agent_role": "packaging_agent",
+      "description": "Create title and thumbnail options.",
+      "reads_sections": ["Validation"],
+      "writes_sections": ["Title Thumbnail Directions"],
+      "required_skills": ["brand_context", "packaging"],
+      "next_stage": "package_review"
+    },
+    {
+      "name": "package_review",
+      "label": "Package Review",
+      "agent_role": "human",
+      "description": "Human selects the strongest package.",
+      "reads_sections": ["Title Thumbnail Directions"],
+      "writes_sections": ["Title Thumbnail Directions"],
+      "next_stage": "draft_direction",
+      "human_owned": true
+    },
+    {
+      "name": "draft_direction",
+      "label": "Draft Direction",
+      "agent_role": "draft_direction_agent",
+      "description": "Create the structure and retention plan.",
+      "reads_sections": ["Title Thumbnail Directions"],
+      "writes_sections": ["Draft Direction"],
+      "required_skills": ["brand_context", "draft_direction"],
+      "next_stage": "human_writing"
+    },
+    {
+      "name": "human_writing",
+      "label": "Human Writing",
+      "agent_role": "human",
+      "description": "Creator writes the draft.",
+      "reads_sections": ["Draft Direction"],
+      "writes_sections": ["Human Draft"],
+      "next_stage": "final_production",
+      "human_owned": true
+    },
+    {
+      "name": "final_production",
+      "label": "Final Production",
+      "agent_role": "final_production_agent",
+      "description": "Polish the script and prepare production notes.",
+      "reads_sections": ["Human Draft"],
+      "writes_sections": ["Final Production"],
+      "required_skills": ["brand_context", "final_production"],
+      "next_stage": "final_review"
+    },
+    {
+      "name": "final_review",
+      "label": "Final Review",
+      "agent_role": "human",
+      "description": "Human approves the final package.",
+      "reads_sections": ["Final Production"],
+      "writes_sections": ["Final Production"],
+      "next_stage": "complete",
+      "human_owned": true
+    },
+    {
+      "name": "complete",
+      "label": "Complete",
+      "agent_role": "none",
+      "description": "Terminal state.",
+      "reads_sections": ["Final Production"],
+      "writes_sections": [],
+      "terminal": true
+    }
+  ]
+}
+

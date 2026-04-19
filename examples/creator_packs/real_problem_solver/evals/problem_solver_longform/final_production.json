@@ -1,0 +1,13 @@
+{
+  "stage": "final_production",
+  "description": "Checks whether the final handoff is practical and production-ready.",
+  "rubric_threshold": 70,
+  "allow_warn_below_threshold": true,
+  "dimensions": [
+    {"name": "script_polish", "label": "Script Polish", "weight": 25, "keywords": ["polish", "line", "clarity"]},
+    {"name": "production_notes", "label": "Production Notes", "weight": 25, "keywords": ["b-roll", "visual", "edit"]},
+    {"name": "voice_preservation", "label": "Voice Preservation", "weight": 25, "keywords": ["preserve", "creator", "voice"]},
+    {"name": "shoot_readiness", "label": "Shoot Readiness", "weight": 25, "keywords": ["shoot", "ready", "handoff"]}
+  ]
+}
+

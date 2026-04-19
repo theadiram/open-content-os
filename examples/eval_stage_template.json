@@ -1,0 +1,46 @@
+{
+  "stage": "your_stage_name",
+  "description": "Quality checks for one workflow stage.",
+  "artifact_sections": ["Your Output Section"],
+  "rubric_threshold": 70,
+  "allow_warn_below_threshold": true,
+  "lightweight": false,
+  "policy_checks": [
+    {
+      "name": "no_empty_output",
+      "description": "The output section should not be empty.",
+      "severity": "blocker"
+    },
+    {
+      "name": "no_fake_evidence",
+      "description": "The output should not claim external proof unless evidence exists.",
+      "severity": "warning"
+    }
+  ],
+  "dimensions": [
+    {
+      "name": "originality",
+      "label": "Originality",
+      "guidance": "Does this output avoid generic, interchangeable thinking?",
+      "weight": 25
+    },
+    {
+      "name": "clarity",
+      "label": "Clarity",
+      "guidance": "Can the next stage use this without guessing?",
+      "weight": 25
+    },
+    {
+      "name": "creator_fit",
+      "label": "Creator Fit",
+      "guidance": "Does it match the creator profile and audience?",
+      "weight": 25
+    },
+    {
+      "name": "proof_strength",
+      "label": "Proof Strength",
+      "guidance": "Are claims grounded in evidence, reasoning, or visible constraints?",
+      "weight": 25
+    }
+  ]
+}

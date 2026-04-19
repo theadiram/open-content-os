@@ -1,0 +1,12 @@
+{
+  "stage": "package_review",
+  "description": "Lightweight check for human package review.",
+  "rubric_threshold": 60,
+  "allow_warn_below_threshold": true,
+  "lightweight": true,
+  "dimensions": [
+    {"name": "selection", "label": "Selection", "weight": 50, "keywords": ["primary", "top"]},
+    {"name": "reason", "label": "Reason", "weight": 50, "keywords": ["why", "reason"]}
+  ]
+}
+

@@ -1,0 +1,12 @@
+{
+  "stage": "human_writing",
+  "description": "Lightweight check for human writing completion.",
+  "rubric_threshold": 60,
+  "allow_warn_below_threshold": true,
+  "lightweight": true,
+  "dimensions": [
+    {"name": "draft_present", "label": "Draft Present", "weight": 50, "keywords": ["draft", "script"]},
+    {"name": "experiment_present", "label": "Experiment Present", "weight": 50, "keywords": ["experiment", "result", "proof"]}
+  ]
+}
+

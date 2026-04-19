@@ -1,0 +1,32 @@
+{
+  "stage": "validation",
+  "description": "Evaluate whether the validation stage gives a clear decision and decision logic.",
+  "rubric_threshold": 66,
+  "allow_warn_below_threshold": true,
+  "dimensions": [
+    {
+      "name": "decision_clarity",
+      "label": "Decision Clarity",
+      "weight": 30,
+      "keywords": ["pass / hold / fail", "next recommended action", "top reasons for decision"]
+    },
+    {
+      "name": "reasoning_quality",
+      "label": "Reasoning Quality",
+      "weight": 25,
+      "keywords": ["strongest reason to make it", "strongest reason not to make it", "top reasons for decision"]
+    },
+    {
+      "name": "score_structure",
+      "label": "Score Structure",
+      "weight": 20,
+      "keywords": ["total score", "per-dimension score"]
+    },
+    {
+      "name": "actionability",
+      "label": "Actionability",
+      "weight": 25,
+      "keywords": ["next recommended action", "pass", "hold", "fail"]
+    }
+  ]
+}

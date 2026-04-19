@@ -1,0 +1,108 @@
+{
+  "name": "problem_solver_longform",
+  "description": "Long-form workflow for creators documenting real problem-solving experiments.",
+  "entry_stage": "ideation",
+  "skill_pack": "problem_solver_longform",
+  "eval_pack": "problem_solver_longform",
+  "stages": [
+    {
+      "name": "ideation",
+      "label": "Research + Experiment Ideation",
+      "agent_role": "research_ideation_agent",
+      "description": "Turn a raw problem area into evidence-backed experiment concepts.",
+      "reads_sections": ["Raw Idea"],
+      "writes_sections": ["Research", "Idea Generation"],
+      "required_skills": ["brand_context", "research", "idea_generation"],
+      "allowed_capabilities": [
+        "youtube.search_videos",
+        "youtube.get_video",
+        "youtube.get_videos",
+        "youtube.get_comments",
+        "transcript.get_video_transcript",
+        "web_search.search",
+        "web_fetch.fetch_url"
+      ],
+      "next_stage": "validation"
+    },
+    {
+      "name": "validation",
+      "label": "Experiment Validation",
+      "agent_role": "validation_agent",
+      "description": "Decide if the concept has real-world stakes, proof path, and creator fit.",
+      "reads_sections": ["Idea Generation"],
+      "writes_sections": ["Validation"],
+      "required_skills": ["brand_context", "idea_validation"],
+      "next_stage": "packaging"
+    },
+    {
+      "name": "packaging",
+      "label": "Proof Packaging",
+      "agent_role": "packaging_agent",
+      "description": "Create title and thumbnail options that communicate the experiment promise.",
+      "reads_sections": ["Validation"],
+      "writes_sections": ["Title Thumbnail Directions"],
+      "required_skills": ["brand_context", "packaging"],
+      "next_stage": "package_review"
+    },
+    {
+      "name": "package_review",
+      "label": "Package Review",
+      "agent_role": "human",
+      "description": "Human chooses top title-thumbnail pairs and one primary package.",
+      "reads_sections": ["Title Thumbnail Directions"],
+      "writes_sections": ["Title Thumbnail Directions"],
+      "next_stage": "draft_direction",
+      "human_owned": true
+    },
+    {
+      "name": "draft_direction",
+      "label": "Story + Retention Plan",
+      "agent_role": "draft_direction_agent",
+      "description": "Turn the chosen package into an experiment story plan.",
+      "reads_sections": ["Title Thumbnail Directions"],
+      "writes_sections": ["Draft Direction"],
+      "required_skills": ["brand_context", "draft_direction"],
+      "next_stage": "human_writing"
+    },
+    {
+      "name": "human_writing",
+      "label": "Human Script",
+      "agent_role": "human",
+      "description": "Creator writes the script using real experiment details.",
+      "reads_sections": ["Draft Direction"],
+      "writes_sections": ["Human Draft"],
+      "next_stage": "final_production",
+      "human_owned": true
+    },
+    {
+      "name": "final_production",
+      "label": "Final Production Handoff",
+      "agent_role": "final_production_agent",
+      "description": "Polish the script and create production notes.",
+      "reads_sections": ["Human Draft"],
+      "writes_sections": ["Final Production"],
+      "required_skills": ["brand_context", "final_production"],
+      "next_stage": "final_review"
+    },
+    {
+      "name": "final_review",
+      "label": "Final Review",
+      "agent_role": "human",
+      "description": "Human approves final production handoff.",
+      "reads_sections": ["Final Production"],
+      "writes_sections": ["Final Production"],
+      "next_stage": "shoot_ready",
+      "human_owned": true
+    },
+    {
+      "name": "shoot_ready",
+      "label": "Shoot Ready",
+      "agent_role": "none",
+      "description": "Terminal state.",
+      "reads_sections": ["Final Production"],
+      "writes_sections": [],
+      "terminal": true
+    }
+  ]
+}
+

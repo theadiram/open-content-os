@@ -1,0 +1,13 @@
+{
+  "stage": "ideation",
+  "description": "Checks whether the concept candidates are grounded in a real problem and experiment path.",
+  "rubric_threshold": 70,
+  "allow_warn_below_threshold": true,
+  "dimensions": [
+    {"name": "problem_reality", "label": "Problem Reality", "weight": 25, "keywords": ["problem", "pain", "real", "user"]},
+    {"name": "proof_path", "label": "Proof Path", "weight": 25, "keywords": ["experiment", "proof", "test", "result"]},
+    {"name": "audience_pull", "label": "Audience Pull", "weight": 25, "keywords": ["audience", "why it matters", "stakes"]},
+    {"name": "creator_fit", "label": "Creator Fit", "weight": 25, "keywords": ["creator", "brand", "positioning"]}
+  ]
+}
+

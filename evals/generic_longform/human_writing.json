@@ -1,0 +1,28 @@
+{
+  "stage": "human_writing",
+  "description": "Lightly evaluate whether the human draft is present and structurally usable.",
+  "artifact_sections": ["Human Draft"],
+  "rubric_threshold": 45,
+  "allow_warn_below_threshold": true,
+  "lightweight": true,
+  "dimensions": [
+    {
+      "name": "draft_completeness",
+      "label": "Draft Completeness",
+      "weight": 40,
+      "keywords": ["hook", "body", "ending", "script"]
+    },
+    {
+      "name": "structure",
+      "label": "Structure",
+      "weight": 30,
+      "keywords": ["level", "section", "transition", "story"]
+    },
+    {
+      "name": "handoff_readiness",
+      "label": "Handoff Readiness",
+      "weight": 30,
+      "keywords": ["production", "notes", "visual", "b-roll"]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "open-content-framework"
+version = "0.1.0"
+description = "Generic local-first scaffold for creator content agent systems."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+
+[project.scripts]
+ocf = "content_agent_framework.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["content_agent_framework*"]

@@ -1,0 +1,52 @@
+name: Bug report
+description: Report a reproducible framework bug.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Open Content Framework.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened?
+      placeholder: The command failed when...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List exact commands and file changes if possible.
+      placeholder: |
+        1. Run `ocf doctor`
+        2. Run `ocf run-stage ...`
+        3. See error...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Command output
+      description: Paste the relevant output. Remove secrets and API keys.
+      render: shell
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: "3.11"
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Include workflow/eval snippets if relevant. Remove private content.
+

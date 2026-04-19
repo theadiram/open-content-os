@@ -1,0 +1,32 @@
+{
+  "stage": "final_production",
+  "description": "Evaluate whether the final production stage produces a usable shoot-ready handoff.",
+  "rubric_threshold": 68,
+  "allow_warn_below_threshold": true,
+  "dimensions": [
+    {
+      "name": "polish_quality",
+      "label": "Polish Quality",
+      "weight": 25,
+      "keywords": ["polish", "refine", "voice", "final"]
+    },
+    {
+      "name": "production_readiness",
+      "label": "Production Readiness",
+      "weight": 30,
+      "keywords": ["b-roll", "music", "visual", "production notes"]
+    },
+    {
+      "name": "clarity",
+      "label": "Clarity",
+      "weight": 20,
+      "keywords": ["editor", "section", "handoff", "final review"]
+    },
+    {
+      "name": "creator_alignment",
+      "label": "Creator Alignment",
+      "weight": 25,
+      "keywords": ["voice", "creator", "brand", "script"]
+    }
+  ]
+}

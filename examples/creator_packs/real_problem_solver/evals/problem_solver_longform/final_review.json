@@ -1,0 +1,12 @@
+{
+  "stage": "final_review",
+  "description": "Lightweight check for final human approval.",
+  "rubric_threshold": 60,
+  "allow_warn_below_threshold": true,
+  "lightweight": true,
+  "dimensions": [
+    {"name": "approval", "label": "Approval", "weight": 50, "keywords": ["approved", "ready"]},
+    {"name": "production_confidence", "label": "Production Confidence", "weight": 50, "keywords": ["shoot", "publish", "final"]}
+  ]
+}
+

@@ -1,0 +1,28 @@
+{
+  "stage": "final_review",
+  "description": "Lightly evaluate whether the final review has enough material for the creator to shoot.",
+  "artifact_sections": ["Human Draft", "Final Production"],
+  "rubric_threshold": 45,
+  "allow_warn_below_threshold": true,
+  "lightweight": true,
+  "dimensions": [
+    {
+      "name": "shoot_readiness",
+      "label": "Shoot Readiness",
+      "weight": 40,
+      "keywords": ["final production", "human draft", "shoot", "production"]
+    },
+    {
+      "name": "handoff_completeness",
+      "label": "Handoff Completeness",
+      "weight": 35,
+      "keywords": ["b-roll", "notes", "music", "visual"]
+    },
+    {
+      "name": "decision_confidence",
+      "label": "Decision Confidence",
+      "weight": 25,
+      "keywords": ["final", "review", "approved", "ready"]
+    }
+  ]
+}

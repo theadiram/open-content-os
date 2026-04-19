@@ -1,0 +1,13 @@
+{
+  "stage": "validation",
+  "description": "Checks whether the chosen idea is worth making.",
+  "rubric_threshold": 72,
+  "allow_warn_below_threshold": true,
+  "dimensions": [
+    {"name": "decision_clarity", "label": "Decision Clarity", "weight": 25, "keywords": ["pass", "hold", "fail", "decision"]},
+    {"name": "proof_strength", "label": "Proof Strength", "weight": 25, "keywords": ["proof", "evidence", "experiment"]},
+    {"name": "execution_realism", "label": "Execution Realism", "weight": 25, "keywords": ["constraints", "risk", "timeline"]},
+    {"name": "brand_fit", "label": "Brand Fit", "weight": 25, "keywords": ["creator", "audience", "positioning"]}
+  ]
+}
+

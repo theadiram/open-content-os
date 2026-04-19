@@ -1,0 +1,13 @@
+{
+  "stage": "packaging",
+  "description": "Checks whether packaging communicates the experiment clearly.",
+  "rubric_threshold": 70,
+  "allow_warn_below_threshold": true,
+  "dimensions": [
+    {"name": "click_clarity", "label": "Click Clarity", "weight": 25, "keywords": ["title", "thumbnail", "promise"]},
+    {"name": "proof_promise", "label": "Proof Promise", "weight": 25, "keywords": ["proof", "before", "after", "experiment"]},
+    {"name": "variation", "label": "Variation", "weight": 25, "keywords": ["pair", "option", "angle"]},
+    {"name": "honesty", "label": "Honesty", "weight": 25, "keywords": ["risk", "truth", "accurate"]}
+  ]
+}
+

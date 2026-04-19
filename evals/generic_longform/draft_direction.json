@@ -1,0 +1,32 @@
+{
+  "stage": "draft_direction",
+  "description": "Evaluate whether the draft direction package gives a usable structure for writing.",
+  "rubric_threshold": 66,
+  "allow_warn_below_threshold": true,
+  "dimensions": [
+    {
+      "name": "hook_strength",
+      "label": "Hook Strength",
+      "weight": 25,
+      "keywords": ["hook", "opening", "curiosity", "retention"]
+    },
+    {
+      "name": "structure",
+      "label": "Structure",
+      "weight": 25,
+      "keywords": ["outline", "sections", "flow", "sequence"]
+    },
+    {
+      "name": "retention_logic",
+      "label": "Retention Logic",
+      "weight": 25,
+      "keywords": ["retention", "payoff", "re-hook", "cadence"]
+    },
+    {
+      "name": "writing_readiness",
+      "label": "Writing Readiness",
+      "weight": 25,
+      "keywords": ["draft", "script", "next step", "human writing"]
+    }
+  ]
+}

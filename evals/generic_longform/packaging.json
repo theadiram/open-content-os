@@ -1,0 +1,32 @@
+{
+  "stage": "packaging",
+  "description": "Evaluate whether the packaging output creates usable title-thumbnail directions.",
+  "rubric_threshold": 68,
+  "allow_warn_below_threshold": true,
+  "dimensions": [
+    {
+      "name": "click_strength",
+      "label": "Click Strength",
+      "weight": 30,
+      "keywords": ["title + thumbnail pairs", "click logic", "top 3 recommended pairs"]
+    },
+    {
+      "name": "pair_quality",
+      "label": "Pair Quality",
+      "weight": 25,
+      "keywords": ["thumbnail", "title", "pair", "risk or weakness"]
+    },
+    {
+      "name": "selection_readiness",
+      "label": "Selection Readiness",
+      "weight": 20,
+      "keywords": ["top 3 recommended pairs", "designer-ready thumbnail brief"]
+    },
+    {
+      "name": "clarity",
+      "label": "Clarity",
+      "weight": 25,
+      "keywords": ["click logic", "risk or weakness", "designer-ready thumbnail brief"]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "stage": "package_review",
+  "description": "Lightly evaluate whether the human packaging review produced a clear selection.",
+  "artifact_sections": ["Title Thumbnail Directions", "Packaging Selection"],
+  "rubric_threshold": 45,
+  "allow_warn_below_threshold": true,
+  "lightweight": true,
+  "dimensions": [
+    {
+      "name": "selection_clarity",
+      "label": "Selection Clarity",
+      "weight": 40,
+      "keywords": ["top choices", "primary pair", "packaging selection"]
+    },
+    {
+      "name": "handoff_readiness",
+      "label": "Handoff Readiness",
+      "weight": 35,
+      "keywords": ["title thumbnail directions", "primary pair", "top choices"]
+    },
+    {
+      "name": "decision_trace",
+      "label": "Decision Trace",
+      "weight": 25,
+      "keywords": ["primary pair", "top choices"]
+    }
+  ]
+}

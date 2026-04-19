@@ -1,0 +1,13 @@
+{
+  "stage": "draft_direction",
+  "description": "Checks whether the script plan creates a strong experiment story.",
+  "rubric_threshold": 70,
+  "allow_warn_below_threshold": true,
+  "dimensions": [
+    {"name": "hook", "label": "Hook", "weight": 25, "keywords": ["hook", "question", "stakes"]},
+    {"name": "story_arc", "label": "Story Arc", "weight": 25, "keywords": ["arc", "setup", "attempt", "result"]},
+    {"name": "retention", "label": "Retention", "weight": 25, "keywords": ["retention", "beat", "tension"]},
+    {"name": "proof_plan", "label": "Proof Plan", "weight": 25, "keywords": ["proof", "scene", "experiment"]}
+  ]
+}
+

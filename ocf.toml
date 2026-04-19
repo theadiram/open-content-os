@@ -1,0 +1,27 @@
+[project]
+name = "open_content_framework"
+default_workflow = "generic_longform"
+default_creator_profile = "generic_builder"
+default_skill_pack = "generic_longform"
+default_eval_pack = "generic_longform"
+
+[paths]
+content = "content"
+creator_profiles = "creator_profiles"
+workflows = "workflows"
+skills = "skill"
+evals = "evals"
+examples = "examples"
+
+[runtime]
+runs = "runs"
+reviews = "reviews"
+locks = "locks"
+queue_runs = "queue_runs"
+eval_runs = "eval_runs"
+memory = "memory"
+evidence = "evidence"
+
+[workers]
+modules = []
+

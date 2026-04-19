@@ -1,0 +1,27 @@
+[project]
+name = "real_problem_solver"
+default_workflow = "problem_solver_longform"
+default_creator_profile = "real_problem_solver"
+default_skill_pack = "problem_solver_longform"
+default_eval_pack = "problem_solver_longform"
+
+[paths]
+content = "content"
+creator_profiles = "creator_profiles"
+workflows = "workflows"
+skills = "skill"
+evals = "evals"
+examples = "examples"
+
+[runtime]
+runs = "runs"
+reviews = "reviews"
+locks = "locks"
+queue_runs = "queue_runs"
+eval_runs = "eval_runs"
+memory = "memory"
+evidence = "evidence"
+
+[workers]
+modules = []
+
